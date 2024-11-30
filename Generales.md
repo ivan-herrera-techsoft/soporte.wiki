@@ -21,5 +21,11 @@
 
 ## Extensiones Visual Studio Code Sugeridas
 
-* 
+* [Compare Folders]: Compara el contenido de dos carpetas a nivel de contenido si es posible
+* [Edit Csv](https://marketplace.visualstudio.com/items?itemName=janisdd.vscode-edit-csv): Herramienta UI para modificar archivos CSV
+* [Json](https://marketplace.visualstudio.com/items?itemName=ZainChen.json): Da formato a archivos json y marca errores de sintaxis
+* [Json Crack](https://marketplace.visualstudio.com/items?itemName=AykutSarac.jsoncrack-vscode): Grafica archivos json para entender su contenido
+* [Log File Highlighter](https://marketplace.visualstudio.com/items?itemName=emilast.LogFileHighlighter): Agrega colores resaltados a los archivos logs para facilitar el entendimiento del flujo y detectar errores mas facilmente
+* [SQLite Viewer](https://marketplace.visualstudio.com/items?itemName=qwtel.sqlite-viewer): Permite visualizar el contenido de una base de datos SQLite
+* [Auto Scroll](https://marketplace.visualstudio.com/items?itemName=pejmannikram.vscode-auto-scroll): Realiza un auto scroll hacia el final del archivo, ideal cuando se esta supervisando un archivo de log en tiempo real.
 

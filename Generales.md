@@ -21,7 +21,7 @@
 
 ## Extensiones Visual Studio Code Sugeridas
 
-* [Compare Folders]: Compara el contenido de dos carpetas a nivel de contenido si es posible
+* [Compare Folders](https://marketplace.visualstudio.com/items?itemName=moshfeu.compare-folders): Compara el contenido de dos carpetas a nivel de contenido si es posible
 * [Edit Csv](https://marketplace.visualstudio.com/items?itemName=janisdd.vscode-edit-csv): Herramienta UI para modificar archivos CSV
 * [Json](https://marketplace.visualstudio.com/items?itemName=ZainChen.json): Da formato a archivos json y marca errores de sintaxis
 * [Json Crack](https://marketplace.visualstudio.com/items?itemName=AykutSarac.jsoncrack-vscode): Grafica archivos json para entender su contenido

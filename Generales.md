@@ -13,11 +13,11 @@
 
 ## Componentes
 
-* [Net 6 Hosting Bundled](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.36-windows-hosting-bundle-installer)
-* [Net 7 Hosting Bundled](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-7.0.20-windows-hosting-bundle-installer)
-* [Net 8 Hosting Bundled](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-8.0.11-windows-hosting-bundle-installer)
-* [Java JER]()
-* [Java RTE]()
+* [Net 6 Hosting Bundle](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.36-windows-hosting-bundle-installer)
+* [Net 7 Hosting Bundle](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-7.0.20-windows-hosting-bundle-installer)
+* [Net 8 Hosting Bundle](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-8.0.11-windows-hosting-bundle-installer)
+* [Java JDK](https://www.oracle.com/java/technologies/downloads/#jdk23-windows)
+
 
 ## Extensiones Visual Studio Code Sugeridas
 

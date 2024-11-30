@@ -1,8 +1,8 @@
 
 ## Instalación de Herramientas
 
-* [Visual Studio Code]()
-* [Sqlite Studio]()
+* [Visual Studio Code](https://code.visualstudio.com/download)
+* [Sqlite Studio](https://sqlitestudio.pl/)
 
 ## Hipervinculos
 
@@ -13,8 +13,13 @@
 
 ## Componentes
 
-* [Net 6 Hosting Bundled]()
-* [Net 7 Hosting Bundled]()
-* [Net 8 Hosting Bundled]()
+* [Net 6 Hosting Bundled](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.36-windows-hosting-bundle-installer)
+* [Net 7 Hosting Bundled](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-7.0.20-windows-hosting-bundle-installer)
+* [Net 8 Hosting Bundled](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-8.0.11-windows-hosting-bundle-installer)
+* [Java JER]()
+* [Java RTE]()
 
-## 
+## Extensiones Visual Studio Code Sugeridas
+
+* 
+

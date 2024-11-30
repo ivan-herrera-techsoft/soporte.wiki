@@ -1,8 +1,10 @@
 ## Instalar Powershell desde CMD
 
-``` bash
-
+Ejecutar el siguiente comando desde la consola CMD
+``` cmd
+winget install --id Microsoft.Powershell --source winget
 ```
+Este comando descargará e instalará la última versión de Ppwershell
 
 
 ## Crear Certificado SSL 
@@ -16,11 +18,31 @@ New-SelfSignedCertificate -DnsName "localhost" -CertStoreLocation "cert:\LocalMa
 ## Servicios de Windows
 
 ### Instalar
+``` powershell
+New-Service -Name "MiServicio" -BinaryPathName "C:\Rutas\Servicio.exe" -DisplayName "Mi Servicio Personalizado" -StartupType Automatic
+```
 
 ### Desinstalar
+```powershell
+Remove-Service -Name "NombreDelServicio"
+```
 
 ### Iniciar
+```powershell
+Start-Service -Name "NombreDelServicio"
+```
 
 ### Buscar
+```powershell
+Get-Service -Name "NombreDelServicio"
+```
+
+### Reiniciar
+```powershell
+Restart-Service -Name "NombreDelServicio"
+```
 
 ### Detener
+```powershell
+Stop-Service -Name "NombreDelServicio"
+```

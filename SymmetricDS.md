@@ -45,7 +45,7 @@ bin\symadmin --engine <nodename> sync-triggers
 bin\symadmin --engine corp-000 send-schema --node-group store
 ```
 
-### Encriptar texto para usar en los archivos de configuración
+### Encriptar texto para usar en los archivos de configuración [(Manual 6.3 Encrypted Passwords)](https://symmetricds.sourceforge.net/doc/3.15/html/user-guide.html#_encrypted_passwords)
 
 ```
 symadmin encrypt-text "text-to-encrypt"

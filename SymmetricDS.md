@@ -35,10 +35,17 @@ bin\sym_service.bat restart
 
 ### Regenerar Triggers
 
+``` bash
+bin\symadmin --engine <nombre_del_motor> rebuild-triggers
 ```
+El comando `rebuild-triggers` regenera los triggers en un nodo de symmetricds (una base de datos sql server), se utiliza normalmente cuando hay cambios en los esquemas de las tablas.
+
+### Enviar cambios en triggers a los nodos
+
+``` bash
 bin\symadmin --engine <nodename> sync-triggers
 ```
-
+El comando `sync-triggers` envía los cambios a los nodos esclavos cuando hay cambios en los triggers.
 ### Enviar cambios en el esquema
 
 ```

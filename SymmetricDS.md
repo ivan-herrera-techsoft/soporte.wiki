@@ -45,6 +45,8 @@ El comando `sync-triggers` regenera los triggers de la base de datos
 
 > Si no se obtiene el efecto deseado, utiliza el parametro -f para forzar la regeneración de los triggers
 
+### Enviar cambios en el esquema
+
 ```
 bin\symadmin --engine corp-000 send-schema --node-group store
 ```

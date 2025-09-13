@@ -33,7 +33,6 @@
 * Realizar respaldos de transacciones cada 15 minutos reduce la perdida de información en caso de desastre.
 * Es importante que en cada actualización de esquema de base de datos (actualización de Pharmacy soft) y cargas iniciales de información, realizar tareas de mantenimiento en los logs de transacciones para evitar problemas de espacio en los discos duros.
 * Los planes de mantenimiento cambian a medida que las tablas de base de datos incrementan su volumen, es por ello que es importante actualizar las tablas de estadisticas y dar mantenimiento a los indices.
-* Los s
 
 
 # Índices y estadísticas

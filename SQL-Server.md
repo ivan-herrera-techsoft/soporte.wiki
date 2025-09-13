@@ -39,14 +39,12 @@
 # Índices y estadísticas
 
 **Heurística práctica (por tabla/índice):**
-
 * Fragmentación 5–30% y `page_count >= 1000` → **REORGANIZE**.
 * ≥ 30% y `page_count >= 1000` → **REBUILD** (ONLINE si licencia lo permite).
 * < 5% o `page_count < 1000` → omitir.
 * Actualiza **estadísticas** después de reorganizar/rebuild grandes o si hubo >20% de cambios.
  
 # Monitoreo y alertas (SQL Agent + DB Mail)
-
 Activa alertas de:
 * Severidad 19–25.
 * Error 823/824/825 (I/O).

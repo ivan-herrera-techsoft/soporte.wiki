@@ -126,6 +126,15 @@ EXEC msdb.dbo.sp_send_dbmail
     @subject = 'Prueba de Database Mail con Gmail',
     @body = '¡Hola! Esto es una prueba desde SQL Server.';
 ```
+---
+### Posibles problemas y soluciones
+
+* **Error de autenticación** → usar contraseña de aplicación, no la normal.
+* **Firewall bloqueando puerto 587** → habilitar salida SMTP en el servidor.
+* **SSMS muestra “The mail could not be sent to the recipients”** → revisar `msdb.dbo.sysmail_event_log`.
+* **SSL/TLS** → Gmail requiere TLS en puerto 587.
+
+
 ### Activación 
 
 ### Creación de alerta con cuentas google

@@ -61,6 +61,71 @@ Activa alertas de:
 
 ## Configuración
 
+
+## Configurar Database Mail con Gmail en SQL Server
+
+### Verificar requisitos previos
+
+* **Servicio SQL Server Agent** debe estar iniciado.
+
+* Tener **Database Mail habilitado**:
+
+``` sql
+EXEC sp_configure 'show advanced options', 1;
+RECONFIGURE;
+EXEC sp_configure 'Database Mail XPs', 1;
+RECONFIGURE;
+```
+
+- - -
+
+### Crear un **Perfil de Database Mail**
+
+En SQL Server Management Studio (SSMS):
+
+1. Ir a **Management → Database Mail → Configure Database Mail**.
+2. Elegir **“Set up Database Mail”**.
+3. Crear un **perfil** (ej: `GmailProfile`).
+4. Agregar una **cuenta SMTP**:
+   * Nombre de cuenta: `MiCuentaGmail`
+   * Dirección de correo: `tunombre@gmail.com`
+   * Servidor SMTP: `smtp.gmail.com`
+   * Puerto: `587`
+   * Autenticación:
+     * Usuario: `tunombre@gmail.com`
+     * Contraseña: **Contraseña de aplicación** (no la normal).
+   * Usar SSL habilitado.
+
+- - -
+
+### Habilitar "Contraseña de aplicación" en Google
+
+> Gmail **ya no permite "Menos aplicaciones seguras"**.\
+
+Necesitas:
+1. Tener **2FA (verificación en dos pasos)** activado en tu cuenta de Google.
+2. Ir a **Seguridad → Contraseñas de aplicaciones** en tu cuenta.
+3. Crear una contraseña para "Correo" en "Otro (nombre personalizado)" → Ej: _SQLServerMail_.
+4. Google te dará una clave de 16 dígitos (ejemplo: `abcd efgh ijkl mnop`).
+
+Esa es la contraseña que se usa en SQL Server Database Mail.
+
+- - -
+
+### Establecer perfil predeterminado
+
+En el asistente, marca el perfil `GmailProfile` como **predeterminado**.
+- - -
+
+### Probar envío de correo
+
+``` sql
+EXEC msdb.dbo.sp_send_dbmail
+    @profile_name = 'GmailProfile',
+    @recipients = 'destinatario@dominio.com',
+    @subject = 'Prueba de Database Mail con Gmail',
+    @body = '¡Hola! Esto es una prueba desde SQL Server.';
+```
 ### Activación 
 
 ### Creación de alerta con cuentas google
